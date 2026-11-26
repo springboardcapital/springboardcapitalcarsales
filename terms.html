@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Terms of Service and Privacy Policy | Springboard Capital</title>
+<meta name="description" content="The terms for using the Springboard Capital website, and how we handle your personal information.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+(function(){ var t = 'light'; try { if (localStorage.getItem('sbc-theme') === 'dark') t = 'dark'; } catch (e) {} document.documentElement.setAttribute('data-theme', t); })();
+</script>
+<style>
+:root{--bg:#F2F2F2;--surface:#FFFFFF;--ink:#111111;--muted:#5C5C5C;--line:#D6D6D6;--red:#E8A91B;--red-text:#8A5D00;--black:#000;--white:#fff;--pic:#E9E9E9;--top-bg:#fff;--top-ink:#111;--top-sub:#666;--top-link:#333;--foot-bg:#E4E4E4;--foot-ink:#444;--display:"Barlow Condensed","Arial Narrow",Impact,sans-serif;--body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;--header-h:70px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="dark"]{--bg:#0A0A0A;--surface:#161616;--ink:#F2F2F2;--muted:#A9A9A9;--line:#303030;--red-text:#F2C14E;--pic:#212121;--top-bg:#000;--top-ink:#fff;--top-sub:#BDBDBD;--top-link:#E6E6E6;--foot-bg:#000;--foot-ink:#BDBDBD}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 24px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+a{color:inherit}img{max-width:100%}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{font:600 15px var(--body);border:2px solid currentColor;background:transparent;color:inherit;padding:9px 18px;border-radius:4px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+.btn.red{background:var(--red);border-color:var(--red);color:#1B120B}.btn.red:hover{background:#C98F0E;border-color:#C98F0E}
+.btn.outline{color:var(--ink);border-color:var(--ink)}.btn.outline:hover{background:var(--ink);color:var(--bg)}
+.btn.light{color:#fff;border-color:rgba(255,255,255,.6)}.btn.light:hover{background:#fff;color:#000;border-color:#fff}
+.btn[disabled]{opacity:.6;cursor:not-allowed}
+/* Header */
+.top{background:var(--top-bg);color:var(--top-ink);position:sticky;top:0;z-index:20;border-bottom:3px solid var(--red);padding-top:env(safe-area-inset-top,0px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:10px;padding-bottom:10px;min-height:var(--header-h)}
+.brand{display:flex;align-items:center;text-decoration:none;color:var(--top-ink)}
+.brand{gap:12px}.mark{width:44px;height:44px;background:var(--red);color:#1B120B;font-family:var(--display);font-weight:700;font-size:26px;display:grid;place-items:center;transform:skewX(-10deg);border-radius:3px;flex:none}.mark span{transform:skewX(10deg);letter-spacing:.02em}.brand-text{font-family:var(--display);font-weight:700;line-height:.95;font-size:24px}.brand-text small{display:block;font-weight:600;font-size:15px;color:var(--top-sub);letter-spacing:.28em}
+.top-right{display:flex;align-items:center;gap:18px;margin-left:auto;justify-content:flex-end}
+nav.mainnav{display:flex;gap:16px;align-items:center;flex-wrap:nowrap}
+nav.mainnav a.link{white-space:nowrap;position:relative;text-decoration:none;font-weight:600;color:var(--top-link);padding:8px 2px;display:inline-block}
+nav.mainnav a.link::after{content:"";position:absolute;left:50%;bottom:2px;width:100%;height:3px;border-radius:3px;background:var(--red);transform:translateX(-50%) scaleX(0);transform-origin:center;transition:transform .3s cubic-bezier(.4,0,.2,1)}
+nav.mainnav a.link:hover,nav.mainnav a.link:focus-visible{color:var(--top-ink);text-decoration:none}
+nav.mainnav a.link:hover::after,nav.mainnav a.link:focus-visible::after{transform:translateX(-50%) scaleX(1)}
+nav.mainnav a.link[aria-current="page"]{color:var(--red-text)}
+.top-actions{display:flex;align-items:center;gap:12px}
+.theme,.menu-btn{width:44px;height:44px;border-radius:50%;border:2px solid currentColor;background:transparent;color:var(--top-ink);cursor:pointer;display:grid;place-items:center;padding:0;flex:none}
+.menu-btn{display:none;border-radius:8px}
+.theme:hover{color:var(--red-text)}
+.theme svg,.menu-btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.theme .sun{display:none}:root[data-theme="dark"] .theme .sun{display:block}:root[data-theme="dark"] .theme .moon{display:none}
+.drawer{position:fixed;inset:0;z-index:60;visibility:hidden}.drawer.open{visibility:visible}
+.drawer .dv{position:absolute;inset:0;background:rgba(0,0,0,.65);opacity:0;transition:opacity .25s}.drawer.open .dv{opacity:1}
+.drawer .dp{position:absolute;top:0;bottom:0;right:0;width:min(340px,88vw);background:var(--surface);color:var(--ink);transform:translateX(100%);transition:transform .28s;overflow-y:auto;padding:calc(14px + env(safe-area-inset-top,0px)) 16px calc(24px + env(safe-area-inset-bottom,0px));border-left:4px solid var(--red)}
+.drawer.open .dp{transform:none}
+.drawer .dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.drawer .dh b{font-family:var(--display);font-size:26px}
+.drawer .dh button{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:transparent;color:var(--ink);font-size:24px;cursor:pointer}
+.drawer a{display:block;padding:11px 10px;border-radius:6px;text-decoration:none;font-weight:600;min-height:44px}.drawer a:hover{background:var(--pic)}
+.drawer a[aria-current="page"]{color:var(--red-text)}.drawer .btn{margin-top:14px;width:100%}
+@media(max-width:899px){nav.mainnav{display:none}.menu-btn{display:grid}}
+@media(min-width:900px){.drawer{display:none}}
+@media(max-width:560px){.top .call-btn{display:none}}
+@media(max-width:760px){.brand-text{font-size:20px}.brand-text small{font-size:12px}.top .wrap{padding-left:12px;padding-right:12px}.theme,.menu-btn{width:40px;height:40px}}
+/* Hero */
+.hero{background:linear-gradient(135deg,#0A0A0A 0%,#2B0408 55%,#E8A91B 150%);color:#fff;padding:64px 0 56px}
+.hero h1{font-family:var(--display);font-size:clamp(40px,7vw,72px);line-height:.98;margin:0 0 14px;max-width:16ch}
+.hero p{font-size:clamp(16px,2.2vw,20px);max-width:58ch;color:#EAEAEA;margin:0 0 24px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+/* Sections */
+.sect{padding:44px 0 8px}
+h2.sec{font-family:var(--display);font-size:clamp(30px,5vw,44px);line-height:1;margin:0}
+.lead{color:var(--muted);max-width:70ch;margin:8px 0 0}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:20px}
+.val{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:6px;padding:18px}
+.val h3{font-family:var(--display);font-size:24px;line-height:1.05;margin:0 0 6px}.val p{margin:0;color:var(--muted);font-size:15px}
+.tools{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.tools input,.tools select{width:100%;min-height:46px;font:500 16px var(--body);padding:9px 12px;border:2px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
+.tools input:focus,.tools select:focus{outline:0;border-color:var(--red)}
+.jobs{display:grid;gap:14px;margin-top:18px}
+.job{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:6px}
+.job summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;gap:14px;justify-content:space-between;align-items:flex-start}
+.job summary::-webkit-details-marker{display:none}
+.job h3{font-family:var(--display);font-size:28px;line-height:1.02;margin:0 0 6px}
+.job .sum{color:var(--muted);margin:6px 0 0;font-size:15px}
+.meta{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;border:1px solid var(--line);background:var(--pic);color:var(--ink);white-space:nowrap}
+.tag.g{border-color:var(--red);color:var(--red-text);background:transparent}
+.chev{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;transition:transform .2s}
+.chev svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.job[open] .chev{transform:rotate(180deg)}
+.jbody{padding:0 18px 18px;border-top:1px solid var(--line)}
+.jbody h4{font-family:var(--display);font-size:20px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px}
+.jbody p{margin:0 0 8px}.jbody ul{margin:0 0 8px;padding-left:20px}.jbody li{margin:3px 0}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:6px;padding:28px 18px;text-align:center;color:var(--muted)}
+.cta{margin-top:22px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:6px;padding:20px;display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.cta h3{font-family:var(--display);font-size:28px;line-height:1;margin:0 0 4px}.cta p{margin:0;color:var(--muted)}
+/* Dialog */
+dialog{border:0;padding:0;border-radius:10px;width:min(720px,calc(100vw - 20px));max-height:calc(100dvh - 20px);background:var(--surface);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.dh2{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;background:#000;color:#fff;border-bottom:3px solid var(--red);position:sticky;top:0;z-index:2}
+.dh2 h2{font-family:var(--display);font-size:28px;margin:0;line-height:1}
+.dh2 button{width:40px;height:40px;border-radius:50%;border:2px solid #fff;background:transparent;color:#fff;font-size:22px;cursor:pointer}
+.dbody{padding:16px 18px}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.fg .full{grid-column:1/-1}
+.fg label{display:block;font-weight:600;font-size:14px;margin:0 0 4px}
+.fg input,.fg select,.fg textarea{width:100%;min-height:46px;font:500 16px var(--body);padding:9px 12px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.fg textarea{min-height:120px;resize:vertical}.fg input:focus,.fg select:focus,.fg textarea:focus{outline:0;border-color:var(--red)}
+.fg input[type=file]{padding:8px;background:var(--surface)}
+.hint{font-size:13px;color:var(--muted);margin:4px 0 0}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:14px 0 4px;font-size:14px}.chk input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--red)}
+.err{color:#B3261E;font-weight:600;margin:10px 0 0}:root[data-theme="dark"] .err{color:#FF8A80}
+.ok{background:var(--pic);border-left:4px solid var(--red);padding:12px 14px;border-radius:4px;margin:10px 0 0}
+.dfoot{display:flex;gap:10px;justify-content:flex-end;padding:12px 18px 16px;flex-wrap:wrap}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+footer{background:var(--foot-bg);color:var(--foot-ink);padding:24px 0;font-size:14.5px;margin-top:48px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}footer a{color:inherit}
+@media(max-width:700px){.tools{grid-template-columns:1fr 1fr}.tools input{grid-column:1/-1}.fg{grid-template-columns:1fr}.job summary{padding:14px}.job h3{font-size:24px}.hero{padding:44px 0 40px}.dfoot .btn{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.doc-hero{background:linear-gradient(135deg,#0A0A0A 0%,#2B0408 55%,#E8A91B 150%);color:#fff;padding:44px 0 36px}
+.doc-hero h1{font-family:var(--display);font-size:clamp(36px,6vw,58px);line-height:1;margin:0 0 8px}
+.doc-hero p{margin:0;color:#EAEAEA;max-width:62ch}
+.doc{max-width:820px;margin:0 auto;padding:28px 20px 8px}
+.toc{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:6px;padding:16px 18px;margin:0 0 8px}
+.toc b{font-family:var(--display);font-size:22px}.doc .toc ul{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:4px 18px}
+.toc a{display:inline-block;padding:4px 0;color:var(--red-text);font-weight:600;text-decoration:none}.toc a:hover{text-decoration:underline}
+.doc h2.part{font-family:var(--display);font-size:clamp(30px,5vw,42px);line-height:1;margin:40px 0 4px;padding-top:6px;border-top:3px solid var(--red)}
+.doc h3{font-family:var(--display);font-size:24px;line-height:1.05;margin:26px 0 6px}
+.doc p,.doc li{max-width:75ch}.doc p{margin:0 0 10px}.doc ul{margin:0 0 10px;padding-left:22px}.doc li{margin:4px 0}
+.doc .meta{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+.doc a{color:var(--red-text);font-weight:600}
+.note{background:var(--pic);border-left:4px solid var(--red);padding:10px 14px;border-radius:4px;margin:14px 0}
+</style>
+<style>
+.btn.red{color:#1B120B}.btn.red:hover{background:#C98F0E;border-color:#C98F0E;color:#1B120B}
+.mark{background:transparent!important;transform:none!important;width:auto!important;height:auto!important;border-radius:0!important}
+.mark img{height:40px;max-width:110px;width:auto;object-fit:contain;display:block}.mark span{transform:none!important}
+.ad-side{background:linear-gradient(150deg,#F5C451 0%,#E8A91B 46%,#8A5D00 100%)!important;color:#1B120B!important}
+:root[data-theme="dark"] .bub.me{background:#3A2D0B}:root[data-theme="dark"] .bub.me .meta{color:#D9C48A}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Springboard Capital home"><div class="mark" aria-hidden="true"><img src="data:image/png;base64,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" alt=""></div><div class="brand-text">Springboard<small>CAPITAL</small></div></a>
+    <div class="top-right">
+      <nav class="mainnav" aria-label="Main">
+        <a class="link" href="cars.html">Cars</a><a class="link" href="land.html">Land</a><a class="link" href="careers.html">Careers</a><a class="link" href="index.html#contact">Contact</a>
+      </nav>
+      <div class="top-actions">
+        <button class="theme" id="themeBtn" type="button" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <a class="btn red call-btn" href="tel:+254700094444">Call us</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="doc-hero"><div class="wrap"><h1>Terms of Service and Privacy Policy</h1><p>The rules for using the Springboard Capital website, and how we look after your personal information.</p></div></section>
+
+<main class="doc">
+  <p class="meta">Last updated: 20 October 2026</p>
+  <nav class="toc" aria-label="On this page"><b>On this page</b>
+    <ul>
+      <li><a href="#terms">Terms of Service</a></li><li><a href="#privacy">Privacy Policy</a></li>
+      <li><a href="#t-listings">Vehicle listings and prices</a></li><li><a href="#t-selling">Selling or trading in</a></li>
+      <li><a href="#t-careers">Careers and job applications</a></li><li><a href="#p-collect">What we collect</a></li>
+      <li><a href="#p-rights">Your rights</a></li><li><a href="#contact-us">Contact us</a></li>
+    </ul>
+  </nav>
+
+  <h2 class="part" id="terms">Terms of Service</h2>
+  <p>These terms apply when you use the Springboard Capital website ("the website"). By using the website, creating an account, sending us a message or submitting a form, you agree to them. If you do not agree, please do not use the website.</p>
+
+  <h3>1. Who we are</h3>
+  <p>Springboard Capital ("we", "us") sells cars, land, lorries and heavy machinery in Kenya, and offers logbook and title deed loans. You can reach us on +254 700 094 444 or at info@springboardcapital.co.ke.</p>
+
+  <h3>2. Using the website</h3>
+  <ul>
+    <li>You must be 18 or older to create an account or make an enquiry.</li>
+    <li>Give us true and complete information, and keep your password private. You are responsible for what happens under your account.</li>
+    <li>Do not misuse the website. That includes trying to break into it, copying it in bulk by automated means, sending spam, or posting anything unlawful, false or abusive.</li>
+    <li>We may suspend or close an account that breaks these terms or puts the website or other users at risk.</li>
+  </ul>
+
+  <h3 id="t-listings">3. Vehicle listings and prices</h3>
+  <ul>
+    <li>We work to keep listings accurate, but descriptions, photos, mileage, specifications and availability are given in good faith and can change or contain mistakes. Please confirm the details with us before you decide.</li>
+    <li>Prices are shown in Kenya shillings (KES). If a price is wrong, we may correct it and will tell you before you commit.</li>
+    <li>A vehicle or plot of land is not reserved or sold to you until we have agreed it with you directly and any agreed deposit or payment has been received and confirmed by us.</li>
+    <li>We encourage you to view and inspect any vehicle before buying, and to ask to see the logbook, title deed and ownership papers. For land, we encourage you to visit the plot and carry out your own search at the lands registry before paying.</li>
+  </ul>
+
+  <h3>4. Viewings, test drives and bookings</h3>
+  <p>Viewings and test drives are by appointment. We may ask for identification and a valid driving licence before a test drive, and we may cancel or reschedule an appointment if needed. We will tell you if we do.</p>
+
+  <h3 id="t-selling">5. Selling or trading in your vehicle</h3>
+  <ul>
+    <li>Sending a vehicle through the sell form is an invitation to talk. It is not an offer to buy, and we are not obliged to buy, list or trade in any vehicle.</li>
+    <li>You confirm that you own the vehicle or are allowed to sell it, and that the details and photos you send are true and are yours to share.</li>
+    <li>You allow us to use the photos and details you send to assess your vehicle and, if we agree to list it, to show it on the website.</li>
+    <li>We may ask you for ownership documents. Keep them private and share them only with us through the way we ask.</li>
+  </ul>
+
+  <h3>6. Messages and enquiries</h3>
+  <p>When you send an enquiry or message, you agree that we may reply by phone, WhatsApp, email or on the website, using the details you gave us.</p>
+
+  <h3 id="t-careers">7. Careers and job applications</h3>
+  <ul>
+    <li>Applying for a role, or sending us your CV, does not create a job or a promise of one. We decide who to interview and hire.</li>
+    <li>Everything in your application must be true. We may check references and qualifications with your agreement.</li>
+    <li>How we handle your CV and details is explained in the Privacy Policy below.</li>
+  </ul>
+
+  <h3>8. Our content</h3>
+  <p>The website design, text, logos and other material belong to Springboard Capital or are used with permission. Please do not copy or reuse them without our written permission. Photography credits are shown on the website footer.</p>
+
+  <h3>9. Other websites</h3>
+  <p>The website may link to other sites, such as WhatsApp. We do not control them and are not responsible for what they say or do.</p>
+
+  <h3>10. Our responsibility to you</h3>
+  <p>We provide the website "as is" and do not promise it will always be available or free of errors. To the extent the law allows, we are not liable for losses that come from using the website or relying on a listing without checking it, or from events outside our control. Nothing in these terms limits any right you have under Kenyan law that cannot be limited, including your rights as a consumer, or our responsibility for anything we cannot lawfully exclude.</p>
+
+  <h3>11. Changes and governing law</h3>
+  <p>We may update these terms and will change the date at the top when we do. Continuing to use the website after a change means you accept it. These terms are governed by the laws of Kenya, and the courts of Kenya can hear any dispute.</p>
+
+  <div class="note"><b>Please note:</b> sales of vehicles are agreed and documented between you and Springboard Capital directly, and the terms of a particular sale (price, deposit, payment and handover) are set out in that agreement.</div>
+
+  <h2 class="part" id="privacy">Privacy Policy</h2>
+  <p>We respect your privacy and handle personal information in line with the Data Protection Act, 2019 of Kenya. This section explains what we collect, why, who sees it and what your choices are.</p>
+
+  <h3 id="p-collect">1. What we collect</h3>
+  <ul>
+    <li><b>Account details:</b> your email address, phone number, name if you give it, and how you heard about us. Your password is stored securely by our login system and we cannot read it.</li>
+    <li><b>Enquiries and messages:</b> what you write to us, the vehicle you ask about, and when.</li>
+    <li><b>Bookings:</b> the vehicle, date and time you choose for a viewing or test drive.</li>
+    <li><b>Selling a vehicle:</b> your contact details, the vehicle details, photos, the price you want, and the ownership or document status you tell us.</li>
+    <li><b>Job applications:</b> your name, email, phone number, location, experience, links and message, and the CV you upload.</li>
+    <li><b>Which vehicles you open:</b> when you are logged in, the website records which vehicle pages you view, so we can follow up on what interests you.</li>
+    <li><b>Browser storage:</b> small items saved in your browser to keep you logged in and remember light or dark mode.</li>
+  </ul>
+
+  <h3>2. Why we use it</h3>
+  <ul>
+    <li>To answer your enquiries and messages, and to arrange viewings and test drives.</li>
+    <li>To run your account and keep it secure.</li>
+    <li>To review vehicles you want to sell or trade in.</li>
+    <li>To consider job applications and contact applicants.</li>
+    <li>To understand which vehicles are popular and improve the website.</li>
+    <li>To meet legal duties and protect ourselves and others from fraud or misuse.</li>
+  </ul>
+  <p>We use your information because you ask us to (for example when you make an enquiry), because you agree to it, because it is needed to deal with you, because we have a genuine business reason that does not override your rights, or because the law requires it.</p>
+
+  <h3>3. Who can see it</h3>
+  <ul>
+    <li>Our staff who need it for their work. Staff only see the parts of the admin area they are given access to.</li>
+    <li>Our database and hosting provider, which stores the information for us under our instructions.</li>
+    <li>Job applications and CVs are kept private and are only opened by people involved in hiring.</li>
+    <li>Authorities or other parties where the law requires or allows us to share it.</li>
+  </ul>
+  <p>We do not sell your personal information.</p>
+
+  <h3>4. Where it is kept and for how long</h3>
+  <p>Our database is hosted on servers in the European Union (Frankfurt). Where information is stored or handled outside Kenya, we take steps to protect it as the law requires. We keep information only as long as we need it for the reasons above or the law requires, and then delete or anonymise it. You can ask us to delete your information sooner.</p>
+
+  <h3>5. Keeping it safe</h3>
+  <p>We use access controls, secure connections and private storage for sensitive files such as CVs. No system is completely secure, so please keep your password private and tell us straight away if you think your account has been misused.</p>
+
+  <h3 id="p-rights">6. Your rights</h3>
+  <p>Under the Data Protection Act, 2019 you can:</p>
+  <ul>
+    <li>ask what personal information we hold about you and get a copy;</li>
+    <li>ask us to correct information that is wrong or incomplete;</li>
+    <li>ask us to delete information we no longer need;</li>
+    <li>object to us using your information for a particular purpose;</li>
+    <li>withdraw your consent at any time, without affecting what we did before; and</li>
+    <li>complain to the Office of the Data Protection Commissioner if you think we have not handled your information properly.</li>
+  </ul>
+  <p>To use any of these rights, contact us using the details below. We may need to confirm who you are first.</p>
+
+  <h3>7. Children</h3>
+  <p>The website is not meant for people under 18, and we do not knowingly collect their information.</p>
+
+  <h3>8. Changes</h3>
+  <p>We may update this policy and will change the date at the top when we do.</p>
+
+  <h2 class="part" id="contact-us">Contact us</h2>
+  <p>Springboard Capital<br>Phone and WhatsApp: <a href="tel:+254700094444">+254 700 094 444</a><br>Email: <a href="mailto:info@springboardcapital.co.ke">info@springboardcapital.co.ke</a><br>Opening hours: Monday to Saturday, 8am to 6pm</p>
+  <p><a class="btn outline" href="index.html">Back to the website</a></p>
+</main>
+
+<footer><div class="wrap"><span>&copy; 2026 Springboard Capital. All rights reserved.</span><span><a href="terms.html#terms">Terms of Service</a> &middot; <a href="terms.html#privacy">Privacy Policy</a> &middot; <a href="careers.html">Careers</a></span></div></footer>
+
+<div class="drawer" id="drawer" aria-hidden="true"><div class="dv" id="dv"></div><aside class="dp" role="dialog" aria-label="Menu"><div class="dh"><b>Menu</b><button type="button" id="dClose" aria-label="Close menu">&times;</button></div><div id="dBody"></div></aside></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+$('themeBtn').addEventListener('click',function(){var t=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('sbc-theme',t)}catch(e){}this.setAttribute('aria-label',t==='dark'?'Switch to light mode':'Switch to dark mode')});
+var dr=$('drawer'),mb=$('menuBtn');
+(function(){var h='';document.querySelectorAll('nav.mainnav > a').forEach(function(a){h+='<a href="'+a.getAttribute('href')+'">'+esc(a.textContent)+'</a>'});h+='<a class="btn red" href="tel:+254700094444">Call us</a>';$('dBody').innerHTML=h})();
+function dOpen(o){dr.classList.toggle('open',o);dr.setAttribute('aria-hidden',o?'false':'true');mb.setAttribute('aria-expanded',o?'true':'false');document.body.style.overflow=o?'hidden':''}
+mb.addEventListener('click',function(){dOpen(true)});$('dClose').addEventListener('click',function(){dOpen(false)});$('dv').addEventListener('click',function(){dOpen(false)});
+$('dBody').addEventListener('click',function(e){if(e.target.closest('a'))dOpen(false)});
+window.addEventListener('resize',function(){if(innerWidth>899)dOpen(false)});
+})();
+
+/* ---------- Page content edited in admin > Website Content ---------- */
+(function(){
+  var PAGE='terms', MAP={"hero_title": ".doc-hero h1", "hero_text": ".doc-hero p", "updated": "main.doc > p.meta"};
+  function apply(rows){
+    var s={}; rows.forEach(function(x){ s[x.key]=x.value; });
+    Object.keys(MAP).forEach(function(k){
+      var v=s['pg.'+PAGE+'.'+k]; if(!v) return;
+      var el=document.querySelector(MAP[k]); if(el) el.textContent=v;
+    });
+  }
+  function go(){
+    var c=(window.supabase?window.supabase.createClient('https://brzbvadthcqotivobpcx.supabase.co','sb_publishable_VSYCRUBhCtt3ENUPYZpg-g_3DoRVGjQ'):null);
+    if(!c) return;
+    c.from('site_settings').select('key,value').like('key','pg.'+PAGE+'.%').then(function(r){ if(!r.error&&r.data) apply(r.data); },function(){});
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',go); else go();
+})();
+</script>
+</body>
+</html>
